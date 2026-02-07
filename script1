@@ -1,0 +1,25 @@
+import random
+
+d1 = random.randint(1, 7)
+d2 = random.randint(1, 7)
+
+if d1 % 2 == 0:
+    print("d1 even")
+    d11 = 0
+else:
+    print("d1 odd")
+    d11 = 1
+
+if d2 % 2 == 0:
+    print("d2 even")
+    d22 = 0
+else:
+    print("d2 odd")
+    d22 = 1
+
+if d11 == d22 and d11 == 0:
+    print("fb won")
+elif d11 == d22 and d11 == 1:
+    print("gs won")
+else:
+    print("draw")
